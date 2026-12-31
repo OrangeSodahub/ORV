@@ -11,11 +11,12 @@ TL;DR ORV generates robot videos with the geometry guidance of 4D occupancy, ach
 ## BibTeX
 If you find our work useful in your research, please consider citing our paper:
 ```bibtex
-@article{yang2025orv,
-    title={ORV: 4D Occupancy-centric Robot Video Generation},
-    author={Yang, Xiuyu and Li, Bohan and Xu, Shaocong and Wang, Nan and Ye, Chongjie and Chen Zhaoxi and Qin, Minghan and Ding, Yikang and Zhu, Zheng and Jin, Xin and Zhao, Hang and Zhao, Hao},
-    journal={arXiv preprint arXiv:2506.03079},
-    year={2025}
+@inproceedings{yang2025orv,
+    title={{ORV}: {4D} Occupancy-centric Robot Video Generation},
+    author={Yang, Xiuyu and Li, Bohan and Xu, Shaocong and Wang, Nan and Ye, Chongjie and Chen, Zhaoxi and Qin, Minghan and Ding, Yikang and Zhu, Zheng and Jin, Xin and Zhao, Hang and Zhao, Hao},
+    booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    pages={1053--1066},
+    year={2026}
 }
 ```
 
